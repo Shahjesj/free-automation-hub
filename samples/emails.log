@@ -1,0 +1,7 @@
+--- 2026-12-06T18:40:07+00:00 ---
+To: team@example.com
+Subject: New contact-form row: Pricing question
+A new row arrived from contact-form.
+
+Details: {"trigger": "new_row", "source": "contact-form", "row_id": 1, "title": "Pricing question", "name": "Asha Verma", "email": "asha@example.com"}
+

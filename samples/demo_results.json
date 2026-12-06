@@ -1,0 +1,46 @@
+{
+  "demo1_schedule_webhook": {
+    "zap": "Demo 1: every 3s ping the webhook",
+    "runs": 2,
+    "echo_server_hits": 2,
+    "echo_payloads": [
+      {
+        "zap": "scheduled-ping",
+        "time": "2026-12-06T18:40:00+00:00"
+      },
+      {
+        "zap": "scheduled-ping",
+        "time": "2026-12-06T18:40:05+00:00"
+      }
+    ],
+    "last_run_status": "success"
+  },
+  "demo2_file_watch_csv": {
+    "zap": "Demo 2: new file -> CSV row",
+    "runs": 2,
+    "csv": "filename,path\ninvoice-1042.pdf,data/watch/invoice-1042.pdf\nphoto.png,data/watch/photo.png",
+    "notifications": [
+      "New file spotted: photo.png",
+      "New file spotted: invoice-1042.pdf"
+    ]
+  },
+  "demo3_inbox_email": {
+    "zap": "Demo 3: new form row -> email + notify",
+    "inbox_row_id": 1,
+    "runs": 1,
+    "run_status": "success",
+    "email_logged": true,
+    "email_excerpt": [
+      "--- 2026-12-06T18:40:07+00:00 ---",
+      "To: team@example.com",
+      "Subject: New contact-form row: Pricing question",
+      "A new row arrived from contact-form.",
+      ""
+    ]
+  },
+  "summary": {
+    "total_zaps": 3,
+    "total_runs": 5,
+    "all_demo_zaps_passed": true
+  }
+}

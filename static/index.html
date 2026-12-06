@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Automation Hub — free Zapier alternative</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">⚡ Free Automation Hub</div>
+  <div class="tag">free forever · no account · runs on your computer</div>
+  <button id="seedBtn" class="btn ghost">Load demo Zaps</button>
+  <button id="checkBtn" class="btn ghost">Check triggers now</button>
+</header>
+
+<main>
+  <section class="card builder">
+    <h2>Build a Zap</h2>
+    <p class="hint">When <b>this trigger</b> happens, do <b>these actions</b>. Use
+      <code>{{event.field}}</code> in any text to insert data from the event.</p>
+    <label>Zap name <input id="zapName" placeholder="e.g. New file → email me"></label>
+    <label>Trigger
+      <select id="triggerType"></select>
+    </label>
+    <div id="triggerConfig"></div>
+    <h3>Actions</h3>
+    <div id="actionList"></div>
+    <div class="row">
+      <select id="actionType"></select>
+      <button id="addActionBtn" class="btn">+ Add action</button>
+    </div>
+    <button id="saveZapBtn" class="btn primary big">Save Zap</button>
+    <div id="builderMsg" class="msg"></div>
+  </section>
+
+  <section class="card">
+    <h2>Your Zaps</h2>
+    <div id="zapList" class="zap-list"><p class="muted">No Zaps yet — build one or load the demo Zaps.</p></div>
+  </section>
+
+  <section class="card wide">
+    <h2>Run history</h2>
+    <table id="runTable">
+      <thead><tr><th>#</th><th>Zap</th><th>Status</th><th>When</th><th>Log</th></tr></thead>
+      <tbody><tr><td colspan="5" class="muted">No runs yet.</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="card wide">
+    <h2>Notifications</h2>
+    <ul id="notifList" class="notifs"><li class="muted">No notifications yet.</li></ul>
+  </section>
+</main>
+
+<footer>Free Automation Hub — not affiliated with Zapier. Your Zaps, runs and data live in a local SQLite database.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
